@@ -72,6 +72,34 @@ function load(){let items=[];try{items=JSON.parse(localStorage.getItem(key)||"[]
 items.slice().reverse().forEach((item,index)=>{const card=document.createElement("article");card.className="note";const time=document.createElement("time");time.textContent=item.date;const heading=document.createElement("strong");heading.textContent=item.title||"Untitled thought";const body=document.createElement("p");body.textContent=item.text;body.style.margin="8px 0 0";card.append(time,heading,body);list.append(card)})}
 form.addEventListener("submit",e=>{e.preventDefault();let items=[];try{items=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}items.push({title:document.getElementById("title").value.trim(),text:document.getElementById("thought").value.trim(),date:new Date().toLocaleString()});localStorage.setItem(key,JSON.stringify(items));form.reset();load()});
 load();
-</script>
+</script><!-- NAYI POETRY -->
+<section style="max-width:800px;margin:40px auto;padding:30px;background:#171725;border:1px solid #2b2a40;border-radius:20px;text-align:center">
+<h2 style="color:#b8a4ff;font-size:28px;margin-bottom:5px">Ek Shayari Likhi Hai</h2>
+<p style="color:#aaa8bf;font-size:14px;letter-spacing:2px">FAVOURITE POETRY</p>
+<p style="white-space:pre-line;color:#f4f1ff;font-size:18px;line-height:1.9;margin-top:20px">Kabhi milogi to sunaunga...
+
+Teri seerat saaf sheeshe ki tarah
+Mere daaman me daagh hazaron hain
+Tu nayab kisi pathar ki tarah
+Mera uthna baithna bazaron me
+
+Teri maujoodgi ka ehtram kar bhi lun
+Jab tu hoga rubaru
+Mere jazbaat ko chupaunga
+
+Ek shayari likhi hai
+Kabhi milogi to sunaunga
+
+Tum ek umr le kar aana
+Main khaali kitabein le aaunga
+Tor kar laane ke waade nahi
+Main qalam se sitaare sajaunga
+
+Mere intezar pe shak kaisa
+Maine tere aane pe likhi hai
+Ek shayari likhi hai
+Kabhi milogi to sunaunga</p>
+<p style="color:#aaa8bf;margin-top:20px">Poetry: Muddassir Writes</p>
+</section>
 </body>
 </html>
